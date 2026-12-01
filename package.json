@@ -1,0 +1,25 @@
+{
+  "name": "basic-discord-bot",
+  "version": "1.0.0",
+  "description": "This is a discord bot I made to show my proficiency in the package.",
+  "license": "ISC",
+  "author": "Gwigg",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "discord.js": "^14.28.1",
+    "dotenv": "^18.0.10",
+    "eslint": "^10.15.0",
+    "js-yaml": "^5.5.0",
+    "moment": "^2.31.0",
+    "mongoose": "^9.13.0",
+    "ms": "^2.1.3",
+    "mysql2": "^3.24.6",
+    "sequelize": "^6.37.8",
+    "winston": "^3.19.0"
+  }
+}
